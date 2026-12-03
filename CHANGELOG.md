@@ -1,5 +1,12 @@
 # Morelord Character Export Changelog
 
+## 0.3.8
+
+### Improvements
+
+- Correct release workflow documentation deployment behavior so a completed publication is not failed by an unnecessary dispatch.
+- Support validated exclusions when assembling release archives.
+
 ## 0.3.7
 
 ### Added
